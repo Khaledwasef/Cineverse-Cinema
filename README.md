@@ -34,7 +34,7 @@ Follow these steps to get your local environment set up.
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YourUsername/Cineverse-AI-Cinema.git
+git clone https://github.com/Khaledwasef/Cineverse-Cinema.git
 cd Cineverse-AI-Cinema
 ```
 
